@@ -47,11 +47,4 @@ ClicBank es una aplicación web tipo SPA (Single Page Application) desarrollada 
 *   Playwright (Framework de pruebas automatizadas)
 *   Git / GitHub (Control de versiones)
 
----
 
-##  Cómo ejecutar el proyecto localmente
-
-1. Clonar el repositorio.
-2. Instalar las dependencias de Node:
-   ```bash
-   npm install
