@@ -1,0 +1,94 @@
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-color: #e9ecef; 
+    padding: 20px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container { 
+    display: none; 
+    width: 100%;
+    max-width: 450px; 
+    background: white; 
+    padding: 25px; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+}
+
+.container.active { display: block; }
+
+h1 { color: #0056b3; text-align: center; }
+
+h2 { color: #0056b3; margin-top: 0; }
+
+input, button { 
+    width: 100%; 
+    padding: 12px; 
+    margin: 8px 0; 
+    box-sizing: border-box; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+}
+
+
+input:disabled { 
+    background-color: #f1f1f1; 
+    cursor: not-allowed; 
+    color: #999;
+}
+
+button { 
+    background-color: #0056b3; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    font-weight: bold; 
+    transition: background 0.3s;
+}
+
+button:hover:not(:disabled) { background-color: #004494; }
+
+button:disabled {
+    background-color: #99bce4;
+    cursor: not-allowed;
+}
+
+.tabs { display: flex; justify-content: space-between; margin-bottom: 20px; border-bottom: 2px solid #ddd; }
+
+.tab-btn { 
+    width: 32%; 
+    background: none; 
+    border: none; 
+    cursor: pointer; 
+    padding: 10px; 
+    color: #555; 
+    border-radius: 5px 5px 0 0; 
+    font-size: 14px;
+}
+
+.tab-btn.active { 
+    border-bottom: 3px solid #0056b3; 
+    font-weight: bold; 
+    color: #0056b3; 
+    background: #f8f9fa; 
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+
+.btn-video { 
+    display: block; 
+    padding: 10px 15px; 
+    background: #ff0000; 
+    color: white; 
+    text-decoration: none; 
+    border-radius: 5px; 
+    margin-top: 20px; 
+    font-weight: bold; 
+    text-align: center;
+}
+.btn-video:hover { background: #cc0000; }

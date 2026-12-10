@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClicBank - Gestión de Clientes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- VENTANA 1: LOGIN -->
+    <section id="login-section" class="container active">
+        <h1> ClicBank - Acceso</h1>
+        <input type="text" id="user" placeholder="Usuario (Admin1)">
+        <input type="password" id="pass" placeholder="Contraseña (Empresa1)">
+        <button id="btnLogin">Ingresar</button>
+        <p id="login-error" style="color: red; display: none;">Datos incorrectos. Verifique sus credenciales.</p>
+    </section>
+
+    <!-- VENTANA 2: APLICACIÓN -->
+    <section id="app-section" class="container">
+        <nav class="tabs">
+            <button class="tab-btn active" onclick="abrirPestana('quienes-somos', this)">Quiénes Somos</button>
+            <button class="tab-btn" onclick="abrirPestana('formulario', this)">Registro Cliente</button>
+            <button class="tab-btn" onclick="cerrarSesion()">Cerrar Sesión</button>
+        </nav>
+
+        <!-- Pestaña 1: Quiénes Somos -->
+        <div id="quienes-somos" class="tab-content active">
+            <h2>Misión</h2>
+            <p>En ClicBank brindamos soluciones financieras ágiles, 100% digitales y sin sucursales físicas, facilitando el acceso al crédito de forma rápida y segura.</p>
+            <h2>Visión</h2>
+            <p>Para el 2030, ser la entidad Fintech líder en Colombia, reconocida por nuestra transparencia, innovación tecnológica y excelencia en el servicio al cliente.</p>
+            <a href="https://www.youtube.com/watch?v=UuJdb4FyhtY" target="_blank" class="btn-video">▶ Ver Video Corporativo</a>
+        </div>
+        
+        <!-- Pestaña 2: Formulario -->
+        <div id="formulario" class="tab-content">
+            <h2>Evaluación de Cliente</h2>
+            <form id="formCliente">
+                <input type="text" id="nombre" placeholder="Primer Nombre" required>
+                
+                <input type="date" id="fechaNacimiento" required>
+                <!-- Mensaje de error en tiempo real para menores de edad -->
+                <p id="msjEdad" style="color: red; font-size: 13px; display: none; margin-top: -5px; margin-bottom: 10px;">
+                    Debes ser mayor de 18 años para solicitar un préstamo.
+                </p>
+                
+                <input type="text" id="profesion" placeholder="Profesión" required>
+                
+                <h3>Últimos 3 Salarios (COP)</h3>
+                <!-- Salarios bloqueados por defecto hasta validar la edad -->
+                <input type="number" id="salario1" placeholder="Salario 1" required disabled>
+                <input type="number" id="salario2" placeholder="Salario 2" required disabled>
+                <input type="number" id="salario3" placeholder="Salario 3" required disabled>
+                
+                <button type="submit" id="btnGuardar" disabled>Guardar y Evaluar Préstamo</button>
+                <button type="button" id="btnVerDatos" style="background-color: #333; margin-top: 20px;"> Ver Clientes Guardados (BD)</button>
+            </form>
+            
+            <div id="resultadoPrestamo" style="margin-top: 15px; font-weight: bold;"></div>
+        </div>
+    </section>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
