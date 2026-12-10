@@ -2,7 +2,7 @@
 
 **Estudiante:** Julio Francisco Mina Advíncula  
 **Institución:** Institución Universitaria Antonio José Camacho (UNIAJC)  
-**Asignatura:** Ingeniería de Software I  
+**Asignatura:** FUNDAMENTOS WEB  
 
 ClicBank es una aplicación web tipo SPA (Single Page Application) desarrollada para gestionar la evaluación crediticia de clientes en una entidad financiera 100% digital. El sistema permite autenticación, validación de reglas de negocio en tiempo real, cálculo de promedios salariales y persistencia de datos en el navegador.
 
